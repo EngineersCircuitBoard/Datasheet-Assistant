@@ -1,0 +1,15 @@
+# Generated files
+index.json
+app_log.txt
+datasheet.txt
+
+# Datasheet PDFs (copyrighted by their manufacturers; keep them local)
+datasheets/*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Old backups
+backup/
+app_old.py

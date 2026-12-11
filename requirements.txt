@@ -1,0 +1,4 @@
+ollama
+pymupdf
+gradio
+pywebview
