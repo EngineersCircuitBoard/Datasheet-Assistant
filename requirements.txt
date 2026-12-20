@@ -2,3 +2,4 @@ ollama
 pymupdf
 gradio
 pywebview
+rank-bm25
