@@ -94,7 +94,6 @@ Settings are CAPITALISED constants at the top of each file:
 |---|---|---|
 | `CHAT_MODEL` | `answer.py` | `llama3.1` |
 | `EMBED_MODEL` | `ingest.py`, `answer.py` | `nomic-embed-text` |
-| `TOP_K` | `answer.py` | `8` chunks per question |
 | `num_ctx` | `answer.py` | `8192` tokens of context |
 | chunk size / overlap | `chunk.py` | 200 / 40 words |
 
