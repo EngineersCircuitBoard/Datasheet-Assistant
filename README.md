@@ -41,7 +41,7 @@ PDF -> text per page (pymupdf)                  question -> vector (search_query
 
 ```
 git clone https://github.com/EngineersCircuitBoard/Datasheet-Assistant
-cd <repo-name>
+cd Datasheet-Assistant
 py -3.13 -m pip install -r requirements.txt
 ```
 
