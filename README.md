@@ -3,7 +3,7 @@
 Ask questions about electronics datasheets in plain English, and get answers with page citations. Everything runs **100% locally** on your PC with [Ollama](https://ollama.com): no internet, no API keys, no data leaves your machine.
 
 > **You:** What is the I2C address of the MAX30102?
-> **Assistant:** The 7-bit I2C address is 0x57 (write 0xAE, read 0xAF) [max30102.pdf p.29]
+> **Assistant:** "0xAE for write and 0xAF for read [max30102.pdf p.29]
 
 ## Features
 
