@@ -26,6 +26,21 @@ PDF -> text per page (pymupdf)                  question -> meaning search (nomi
        search_document: prefix)                     -> llama3.1 (temp 0, 8192 context)
     -> index.json                                   -> answer with citations
 ```
+## Results
+
+Tested with 10 questions on the AD8232 and MAX30102 datasheets, marked by hand.
+
+| Version | Score |
+|---|---|
+| Meaning search only | 6/10 |
+| Meaning + keyword search | 9/10 |
+
+The first version missed exact values such as supply current, because one
+line of numbers gets lost in a 200-word chunk. Adding BM25 keyword search
+fixed this.
+
+Known issues: it can misread the row in a register table (MAX30102 part ID),
+and it once labelled a MAX30102 value as coming from the AD8232 datasheet.
 
 ## Requirements
 
