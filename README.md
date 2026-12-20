@@ -3,7 +3,7 @@
 Ask questions about electronics datasheets in plain English, and get answers with page citations. Everything runs **100% locally** on your PC with [Ollama](https://ollama.com): no internet, no API keys, no data leaves your machine.
 
 > **You:** What is the I2C address of the MAX30102?
-> **Assistant:** "0xAE for write and 0xAF for read [max30102.pdf p.29]
+> **Assistant:** 0xAE for write and 0xAF for read [max30102.pdf p.29]
 
 ## Features
 
@@ -20,9 +20,9 @@ This is a **RAG** (Retrieval-Augmented Generation) app. The model doesn't answer
 
 ```
 INDEXING (once per PDF)                         ANSWERING (every question)
-PDF -> text per page (pymupdf)                  question -> vector (search_query: prefix)
-    -> 200-word chunks, 40-word overlap             -> cosine similarity vs every chunk
-    -> vectors (nomic-embed-text,                   -> top 8 chunks, labelled [file p.N]
+PDF -> text per page (pymupdf)                  question -> meaning search (nomic-embed-text, cosine)  -> top 4 chunks
+    -> 200-word chunks, 40-word overlap             -> keyword search (BM25, filler words removed) -> top 6 chunks
+    -> vectors (nomic-embed-text,                   -> up to 10 chunks, labelled [file p.N]
        search_document: prefix)                     -> llama3.1 (temp 0, 8192 context)
     -> index.json                                   -> answer with citations
 ```
