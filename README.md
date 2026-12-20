@@ -31,6 +31,7 @@ PDF -> text per page (pymupdf)                  question -> vector (search_query
 
 - Windows 10/11 (WebView2 is built in)
 - [Python 3.13](https://www.python.org/downloads/)
+- rank-bm25
 - [Ollama](https://ollama.com/download), with these two models:
   ```
   ollama pull llama3.1
