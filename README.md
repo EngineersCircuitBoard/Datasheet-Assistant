@@ -80,7 +80,7 @@ Inside the app:
 | `app.py` | The app: Gradio layout (drop zone, buttons, chat) shown in a pywebview desktop window |
 | `ingest.py` | Indexes PDFs: `add_pdf()` for one file, `sync_folder()` for the whole `datasheets/` folder. Run it directly to index without the app. |
 | `chunk.py` | Reads PDFs page by page and splits them into overlapping chunks, skipping numeric graph data |
-| `answer.py` | Retrieval and answering: cosine search, top-8 chunks, llama3.1 with citation rules. Run it directly for a terminal Q&A loop. |
+| `answer.py` | Retrieval and answering: meaning + keyword search, top-8 chunks, llama3.1 with citation rules. Run it directly for a terminal Q&A loop. |
 | `datasheets/` | Your PDFs (not committed; see `.gitignore`) |
 | `index.json` | Generated index of chunks and vectors (not committed) |
 | `datasheet.ico` | App icon |
