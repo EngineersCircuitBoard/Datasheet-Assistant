@@ -27,30 +27,6 @@ PDF -> text per page (pymupdf)                  question -> vector (search_query
     -> index.json                                   -> answer with citations
 ```
 
-## Testing
-
-```
-Easy Questions:
-(Q1) user: What is the I2C address of the MAX30102?
-assistant: The I2C address of the MAX30102 is 0xAE (write address) and 0xAF (read address) [max30102.pdf p.29].
-
-(Q2) user: What are the minimum, typical and maximum VDD supply voltages of the MAX30102?
-assistant: I could not find the minimum, typical and maximum VDD supply voltages of the MAX30102 in the provided datasheet excerpts.
-
-(Q3) user: How many samples can the MAX30102 FIFO store?
-assistant: According to [max30102.pdf p.14], the FIFO can store up to 32 samples of data.
-Also, according to [max30102.pdf p.14], the FIFO can store 192 total bytes of data, which is equivalent to 64 samples (since each sample is 3 bytes of data).
-Therefore, the MAX30102 FIFO can store 32 samples of data.
-
-(Q4) user: What is the part ID of the MAX30102, and which register holds it?
-assistant: According to [max30102.pdf p.11], the part ID is stored in register 0xFE, and it is a 2-digit hexadecimal number (00 to FF) for part revision identification, denoted by *XX.
-
-(Q5) user: Which mode setting puts the MAX30102 in SpO2 mode?
-assistant: According to [max30102.pdf p.18], the SpO2 mode is set by the following mode setting:
-011 SpO2 mode Red and IR
-This is found in the Mode Control Table 5.                             
-```
-
 ## Requirements
 
 - Windows 10/11 (WebView2 is built in)
